@@ -87,3 +87,9 @@ varOne, varTwo, varThree = 1,2,3
 print(varOne)
 print(varTwo)
 print(varThree)
+
+# Assign all variables to the same value at once
+varOne = varTwo = varThree = 4
+print(varOne)
+print(varTwo)
+print(varThree)
