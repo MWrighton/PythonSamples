@@ -81,3 +81,9 @@ Var1 = 123456
 
 # Variable names are case sensitive! var1 != Var1
 print(var1)
+
+# Multiple variables can be assigned at the same time
+varOne, varTwo, varThree = 1,2,3
+print(varOne)
+print(varTwo)
+print(varThree)
