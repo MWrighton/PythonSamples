@@ -93,3 +93,17 @@ varOne = varTwo = varThree = 4
 print(varOne)
 print(varTwo)
 print(varThree)
+
+# Print multiple variables at the same time
+print(varOne, varTwo, varThree) # Outputs 4 4 4
+print(varOne + varTwo + varThree) # Outputs 12
+
+varOne, varTwo, varThree = "one", "two", "three"
+print(varOne + varTwo + varThree) # Outputs onetwothree
+
+# Define a function
+def newFunc():
+  print("Blast off in " + varThree, varTwo, varOne)
+
+# Run the function
+newFunc()
