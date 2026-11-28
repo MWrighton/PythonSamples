@@ -72,7 +72,12 @@ print(str(variable1))
 print(int(variable1))
 print(float(variable1))
 
-variable2 = 2
 print(type(str(variable1)))
 print(type(int(variable1)))
 print(type(float(variable1)))
+
+var1 = 'strings can use single or double quotes'
+Var1 = 123456
+
+# Variable names are case sensitive! var1 != Var1
+print(var1)
