@@ -118,3 +118,15 @@ def testGlobalFunc():
 testGlobalFunc() # prints 9
 
 print(testGlobal) # prints 8
+
+# global keyword
+testGlobal2 = 7
+
+def testGlobalFunc2():
+  global testGlobal2
+  testGlobal2 = 6
+  print(testGlobal2)
+
+testGlobalFunc2() # prints 6
+
+print(testGlobal2) # prints 6
