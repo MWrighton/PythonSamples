@@ -107,3 +107,14 @@ def newFunc():
 
 # Run the function
 newFunc()
+
+# Display text from global and local function variable
+testGlobal = 8
+
+def testGlobalFunc():
+  testGlobal = 9
+  print(testGlobal)
+
+testGlobalFunc() # prints 9
+
+print(testGlobal) # prints 8
