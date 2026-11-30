@@ -1,5 +1,5 @@
 """
-This is practice file
+This is a practice file
 In which to learn Python
 Here is a multiline comment.
 """
@@ -133,6 +133,9 @@ print(testGlobal2) # prints 6
 
 # Data types in Python
 # Each of these has their own constructor
+# String
+# Strings are arrays
+# There is NOT a char type, it's just a string with one character in it
 a = "Hello" # str
 # Number types in Python: int, float, complex
 b = 1 # int
@@ -155,3 +158,10 @@ o = None # Nonetype - indicates no value, similar to null
 import random
 
 print(random.randrange(1, 100))
+
+# Multi-line - can be """text""" OR '''text''' 
+multiLine1 = """Oh say can you see
+By the dawn's early light"""
+multiline2 = '''What so proudly we hailed
+At the twilight's last gleaming'''
+print(multiLine1[3]) # Prints 's'
