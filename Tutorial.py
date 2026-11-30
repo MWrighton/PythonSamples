@@ -130,3 +130,21 @@ def testGlobalFunc2():
 testGlobalFunc2() # prints 6
 
 print(testGlobal2) # prints 6
+
+# Data types in Python
+# Each of these has their own constructor
+a = "Hello" # str
+b = 1 # int
+c = 2.0 # float
+d = 1j # complex - the 'j' is equivalent to the imaginary 'i' but is a j because of reasons outside the scope of this exercise
+e = ["turkey", "mashed potatoes", "gravy"] # list
+f = ("turkey", "mashed potatoes", "gravy") # tuple
+g = range(6) # range of numbers between 0 and the number listed
+h = {"day" : 1, "era" : "Year of Our Lord"} # dict - for key-value pairs
+i = {"maxima", "moschata", "pepo", "mixta"} # set
+j = frozenset({"maxima", "moschata", "pepo", "mixta"}) # frozenset - an immutable, hashable set
+k = True # boolean
+l = b"Cucurbita" # byte
+m = bytearray(4) # bytearray
+n = memoryview(bytes(5)) # Memoryview - provides direct access to an object's memory without copying it
+o = None # Nonetype - indicates no value, similar to null
