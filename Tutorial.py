@@ -134,9 +134,11 @@ print(testGlobal2) # prints 6
 # Data types in Python
 # Each of these has their own constructor
 a = "Hello" # str
+# Number types in Python: int, float, complex
 b = 1 # int
-c = 2.0 # float
+c = 2.0 # float - can also use e, EX: 6e4
 d = 1j # complex - the 'j' is equivalent to the imaginary 'i' but is a j because of reasons outside the scope of this exercise
+
 e = ["turkey", "mashed potatoes", "gravy"] # list
 f = ("turkey", "mashed potatoes", "gravy") # tuple
 g = range(6) # range of numbers between 0 and the number listed
@@ -148,3 +150,8 @@ l = b"Cucurbita" # byte
 m = bytearray(4) # bytearray
 n = memoryview(bytes(5)) # Memoryview - provides direct access to an object's memory without copying it
 o = None # Nonetype - indicates no value, similar to null
+
+# Python has to import a module to do random numbers
+import random
+
+print(random.randrange(1, 100))
