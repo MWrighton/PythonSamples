@@ -165,3 +165,20 @@ By the dawn's early light"""
 multiline2 = '''What so proudly we hailed
 At the twilight's last gleaming'''
 print(multiLine1[3]) # Prints 's'
+
+# No special characters for strings-within-strings as long as they don't match
+string1 = "'Hello there!' he said."
+string2 = '"Hello there yourself!" she replied.'
+
+# String length
+print(len(string1))
+
+# Check for the existance of a substring:
+print("Hello" in string2)
+
+# Check for the NON-existance of a substring:
+print("Pastry" not in string2)
+
+# If statement
+if "Pastry" not in string2:
+  print("This is not about baking.")
