@@ -45,3 +45,10 @@ print("Pastry" not in string2)
 # If statement
 if "Pastry" not in string2:
   print("This is not about baking.")
+
+# Slicing 
+print (string2[1:6]) # Prints 'Hello'
+# If there is no start index it will start at the beginning of the string
+print (string2[:6]) # Prints '"Hello'
+# If there is no end index it will go to the end of the string
+print (string2[15:]) # Prints 'urself!" she replied.'
