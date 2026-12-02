@@ -47,8 +47,25 @@ if "Pastry" not in string2:
   print("This is not about baking.")
 
 # Slicing 
-print (string2[1:6]) # Prints 'Hello'
+print(string2[1:6]) # Prints 'Hello'
 # If there is no start index it will start at the beginning of the string
-print (string2[:6]) # Prints '"Hello'
+print(string2[:6]) # Prints '"Hello'
 # If there is no end index it will go to the end of the string
-print (string2[15:]) # Prints 'urself!" she replied.'
+print(string2[15:]) # Prints 'urself!" she replied.'
+
+# All uppercase
+print(string2.upper())
+
+# All lowercase
+print(string2.lower())
+
+# Remove whitespace at the BEGINNING and END
+string3 = " Someone remove the extra space! "
+print(string3.strip())
+
+# Replace part of the string
+print(string2.replace("Hello", "Goodbye"))
+
+# Split a string into an array of substrings
+string4 = "squash,cucumbers,watermelons,musk melons"
+print(string4.split(",")) #using the "," as the separator
