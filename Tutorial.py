@@ -69,3 +69,6 @@ print(string2.replace("Hello", "Goodbye"))
 # Split a string into an array of substrings
 string4 = "squash,cucumbers,watermelons,musk melons"
 print(string4.split(",")) #using the "," as the separator
+
+# Concatenate strings with the + symbol]
+print("These" + " " + "strings" + " " + "will" + " " + "be" + " " + "combined!")
