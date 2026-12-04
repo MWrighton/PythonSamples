@@ -33,6 +33,10 @@ print(multiLine1[3]) # Prints 's'
 string1 = "'Hello there!' he said."
 string2 = '"Hello there yourself!" she replied.'
 
+# If they do match, use an escape character
+string3 = "\"I haven't seen you in a while!\""
+string4 = '\'Likewise!\''
+
 # String length
 print(len(string1))
 
@@ -76,4 +80,11 @@ print("These" + " " + "strings" + " " + "will" + " " + "be" + " " + "combined!")
 # Text with variables
 numOfApples = 1300
 newString = f"You have this many apples remaining: {numOfApples}"
+print(newString)
+
+cost = 5
+newString = f"The apples are ${cost:.2f} dollars per piece"
+print(newString)
+
+newString = f"The cost for all the apples combined is ${cost*numOfApples:.2f}"
 print(newString)
