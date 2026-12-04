@@ -72,3 +72,8 @@ print(string4.split(",")) #using the "," as the separator
 
 # Concatenate strings with the + symbol]
 print("These" + " " + "strings" + " " + "will" + " " + "be" + " " + "combined!")
+
+# Text with variables
+numOfApples = 1300
+newString = f"You have this many apples remaining: {numOfApples}"
+print(newString)
