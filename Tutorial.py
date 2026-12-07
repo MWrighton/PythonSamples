@@ -88,3 +88,30 @@ print(newString)
 
 newString = f"The cost for all the apples combined is ${cost*numOfApples:.2f}"
 print(newString)
+
+# Boolean
+print(5 > 6) # False
+print(5 < 6) # True
+print(5 == 6) # False
+print(bool(0)) # False
+
+# Test a string for boolean
+print(bool("Hello")) # True
+print(bool("")) # False
+print(bool(" ")) # True (apparently a space counts)
+
+# More empty things that evaluate to False
+print(bool(None))
+print(bool(()))
+print(bool([]))
+print(bool({}))
+
+# Functions can return booleans
+def returnsTrue() :
+  return True
+
+def returnsFalse() :
+  return False
+
+print(returnsTrue())
+print(returnsFalse())
