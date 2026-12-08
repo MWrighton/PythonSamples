@@ -115,3 +115,33 @@ def returnsFalse() :
 
 print(returnsTrue())
 print(returnsFalse())
+
+# // = Floor division - returns just the integer from division (EX: 3.33 would be 3 instead)
+print(10//3)
+
+# 'Walrus' opperator
+numList = [1, 2, 3, 4, 5, 6, 7]
+if (count := len(numList)) > 3:
+    print(f"Count has {count} elements")
+
+# Chaining operators
+number = 6
+print(1 < number < 10)
+print(1 < number and number < 10)
+
+# is and is not
+# is checks if the object is the EXACT SAME object in memory
+# == checks if the object is equivalent to the the other object
+print(number is 6) # True
+print(number is 16) # False
+print(number is not 6) # False
+print(number is not 16) # True
+
+# in and not in
+print(number in [6, 7, 8]) # True
+print(number not in [6, 7, 8]) # False
+
+# in is case sensitive!
+print("It" in "It is alive!") # True
+print("It" in "it is alive!") # False
+print("Zounds" in "It is alive!") # False
