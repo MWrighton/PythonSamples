@@ -145,3 +145,29 @@ print(number not in [6, 7, 8]) # False
 print("It" in "It is alive!") # True
 print("It" in "it is alive!") # False
 print("Zounds" in "It is alive!") # False
+
+# Bitwise Operators
+# Sets bit to 1 if both bits are 1, 0 otherwise
+print(6 & 3) # Prints 2
+
+# Sets bit to 1 if either bit is 1, 0 otherwise
+print(6 | 3) # Prints 7
+
+# Sets bit to 1 if ONLY one bit is 1, 0 otherwise
+print(6 ^ 3) # Prints 5
+
+# Operator precedence:
+# Parenthesis ()
+# Exponent **
+# Unary -x, +x, ~x
+# Multiplication, division, floor division, and modulus *, /, //, %
+# Addition and subtraction +, -
+# Bitwise shifts <<, >>
+# Bitwise And &
+#Bitwise XOR ^
+# Bitwise Or |
+# Comparisons ==, !=, >, >=, <, <=, is, is not, in, not in
+# Logical Not not
+# Logical And and
+# Logical Or or
+# Anything on the same level is left to right
