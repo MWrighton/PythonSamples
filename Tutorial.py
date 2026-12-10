@@ -171,3 +171,24 @@ print(6 ^ 3) # Prints 5
 # Logical And and
 # Logical Or or
 # Anything on the same level is left to right
+
+
+# Lists can have duplicates
+newList = [1, 1, 2, 3, 5]
+
+# Lists can have different data types!
+manyTypeList = ["Hello", 1, 2, False]
+
+newList2 = list((3,6,9,15))
+print(newList2)
+
+# Can use a negative index to start from the end!
+print(newList2[-1]) # Prints 15
+
+# Can specify a range of indexes
+print(newList2[1:3]) # Prints [6, 9]
+print(newList2[-4:-2]) # Prints [3, 6]
+
+# Check for an item in the list:
+if 6 in newList2:
+  print("Item found.")
