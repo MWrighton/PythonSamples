@@ -192,3 +192,31 @@ print(newList2[-4:-2]) # Prints [3, 6]
 # Check for an item in the list:
 if 6 in newList2:
   print("Item found.")
+
+# Replace an item in the list
+newList2[1] = 9
+print(newList2[1])
+
+# Replace multiple items in the list
+newList2[1:3] = [-1, 0]
+print(newList2)
+
+# Items move if a different number of replacements are given
+newList2[1:3] = [11]
+print(newList2)
+newList2[0:1] = [3, 6, 9, 12, 15, 18]
+print(newList2)
+
+# Add an item without changing an existing item
+index = 1
+newList2.insert(index, 54)
+print(newList2)
+
+# Add an item to the end
+newList2.append(77)
+print(newList2)
+
+# Combine lists
+# NOTE: extend() works for any iteratable thing (sets, tuples), not just lists
+newList2.extend(newList)
+print(newList2)
