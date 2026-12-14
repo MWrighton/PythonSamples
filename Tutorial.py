@@ -220,3 +220,22 @@ print(newList2)
 # NOTE: extend() works for any iteratable thing (sets, tuples), not just lists
 newList2.extend(newList)
 print(newList2)
+
+# Remove an item from the list - only the first occurance!
+newList2.remove(1)
+print(newList2)
+
+# Remove the item at the end of the list
+newList2.pop()
+print(newList2)
+
+# Remove an item at a specific index
+newList2.pop(0)
+print(newList2)
+
+del newList2[2]
+print(newList2)
+
+# Empty the list
+newList2.clear()
+print(newList2)
