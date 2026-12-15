@@ -239,3 +239,20 @@ print(newList2)
 # Empty the list
 newList2.clear()
 print(newList2)
+
+# Loop through list
+for x in newList:
+   print(x)
+
+# Or use the length of the list
+for x in range(len(newList)):
+  print(newList[x])
+
+# Or use list syntax
+[print(x) for x in newList]
+
+# Or use a while loop
+x = 0
+while x < len(newList):
+  print(newList[x])
+  x = x + 1
