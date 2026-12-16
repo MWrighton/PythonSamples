@@ -256,3 +256,28 @@ x = 0
 while x < len(newList):
   print(newList[x])
   x = x + 1
+
+# Check for words with a specified letter in them
+checkList = ["moschata", "mixta", "maxima", "pepo"]
+newList3 = []
+for i in checkList:
+  if "m" in i:
+    newList3.append(i)
+
+print(newList3)
+
+# Or use the short version with some add-ons:
+newList4 = [x.upper() for x in checkList if "m" in x] # Note: the 'if' portion is optional
+print(newList4)
+
+# Sort the list alphabetically
+newList4.sort()
+print(newList4)
+
+# Sort numbers from highest to lowest
+newList.sort(reverse = True)
+print(newList)
+
+# Sort numbers from lowest to highest
+newList.sort()
+print(newList)
