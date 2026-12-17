@@ -281,3 +281,24 @@ print(newList)
 # Sort numbers from lowest to highest
 newList.sort()
 print(newList)
+
+# Sort is case sensitive - capital letters go first
+capsList = [ "MIXTA", "moschata", "maxima", "PEPO"]
+capsList.sort()
+print(capsList) # Prints ['MIXTA', 'PEPO', 'maxima', 'moschata']
+
+# Make all the letters the same case in the sort to make it case insensitive
+capsList.sort(key = str.lower)
+print(capsList) # Prints ['maxima', 'MIXTA', 'moschata', 'PEPO']
+
+# Copy a list
+newCapsList = capsList.copy()
+print(newCapsList)
+
+# Alternate way to copy a list
+newCapsList2 = list(newCapsList)
+print(newCapsList2)
+
+# Alternate way to copy a list
+newCapsList3 = newCapsList[:]
+print(newCapsList3)
