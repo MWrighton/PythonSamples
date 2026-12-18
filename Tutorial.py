@@ -302,3 +302,29 @@ print(newCapsList2)
 # Alternate way to copy a list
 newCapsList3 = newCapsList[:]
 print(newCapsList3)
+
+# Tuples - data collection like lists
+# Tuples are unchangable. This includes the order of items in the tuple.
+newTuple = (1, 2, 3, 4)
+print(newTuple)
+
+# Tuples allow duplicates
+newTuple2 = (3, 5, 7, 9, 3, 5, 7)
+print(newTuple2)
+
+# Tuples can have only one item, but they have to have a comma to tell Python they're a tuple
+singleItemTuple = ("one",)
+print(singleItemTuple)
+
+# Tuples can be empty
+emptyTuple = ()
+# Tuples are objects with type 'tuple'
+print(type(emptyTuple))
+
+# Tuples can contain any data type
+# Tuples can also contain different data types at the same time
+diffDataTuple = ("xyz", False, True, 36, "ocean")
+print(diffDataTuple)
+
+# Get Tuple length
+print(len(diffDataTuple))
